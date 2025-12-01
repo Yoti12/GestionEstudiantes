@@ -5,6 +5,7 @@ import java.util.Scanner;
 
 public class Main {
 
+
     public static void agregaEstudiante(Scanner sc) {
         System.out.println("Ingresa el nombre del estudiante");
         String nombre = sc.nextLine();
